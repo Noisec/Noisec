@@ -1,11 +1,12 @@
 - 👋 Hi, I’m Noisec
-- 👀 I’m interested in anything related to any .exe file 
-- 🗃️ Currently learning python and C# (also learned vb.net, html, css and js a while ago)
+- I’m interested in anything related to any .exe file
+- Big fan of privacy, security and decentralisation 
+- 🗃️ Currently learning Rust and C (also learned python and C# a while ago)
 
 ![](https://komarev.com/ghpvc/?username=Noisec&color=grey)
 
 
-also, <a lustaság az összes találmány alapja>
+Quote of the <timespan between 2022.12.10 and the today's date>: A lustaság az összes találmány alapja.
 
 
 
